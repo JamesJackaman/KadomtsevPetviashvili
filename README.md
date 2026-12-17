@@ -1,5 +1,7 @@
 # Hamiltonian space-time finite elements for the Kadomtsev-Petviashvili equation
 
+[![DOI](https://zenodo.org/badge/github/1490140125.svg)](https://doi.org/10.5281/zenodo.25339523)
+
 This repository is a supplement to the paper *Hamiltonian space-time finite element discretisations of the Kadomtsev-Petviashvili equation*, and contains the implementation required to reproduce the numerical experiments presented within.
 
 ## Installation
